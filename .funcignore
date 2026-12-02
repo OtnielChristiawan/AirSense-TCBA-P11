@@ -1,0 +1,13 @@
+.git*
+.vscode/
+__azurite*
+__blobstorage__/
+__queuestorage__/
+__pycache__/
+.pytest_cache/
+*.pyc
+local.settings.json
+test/
+test_aqi.py
+.venv/
+AzuriteConfig
